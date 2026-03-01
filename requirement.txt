@@ -1,0 +1,6 @@
+pydantic
+dotenv
+langchain
+wikipedia
+langchain-community
+langchain-google-genai
